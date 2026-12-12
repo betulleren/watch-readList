@@ -18,14 +18,13 @@ export default function HomePage() {
   // CREATE & UPDATE handler
   const handleSaveItem = (formData) => {
     if (editingItem) {
-      const updatedItems = Items.map((item) => 
-        item.id === editingItem.id ? {...item, ...formData}: item);
+      const updatedItems = items.map((item) => 
+        item.id === editingItem.id ? { ...item, ...formData } : item
+      );
 
       setItems(updatedItems);
-
       setEditingItem(null);
     } else {
-      // TODO (CREATE): Use createMediaItem(formData) and add it to the beginning of items array
       const newItem = createMediaItem(formData);
       setItems((prevItems) => [newItem, ...prevItems]);
     }
