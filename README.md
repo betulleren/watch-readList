@@ -1,27 +1,29 @@
 # 📚🎬 Watch & Read List
 
-Modern web geliştirme pratikleri kullanılarak **React**, **Tailwind CSS** ve **LocalStorage** ile geliştirilmiş kişisel Kitap ve Film takip uygulaması.
+A personal Book and Movie tracking web application built with **React**, **Tailwind CSS**, and **LocalStorage** following modern web development practices.
 
-## 📸 Ekran Görüntüsü
+🔗 **Live Demo:** [https://watch-readlist.netlify.app/](https://watch-readlist.netlify.app/)
 
-![Watch & Read List Uygulama Görünümü](./Screenshot/image.png)
+## 📸 Screenshot
 
-## ✨ Özellikler
+![Watch & Read List Preview](./Screenshot/image.png)
 
-- **Ekleme (Create):** Başlık, tür (Kitap / Film), yazar veya yönetmen, okuma/izleme durumu ve 1–5 arası puan bilgisiyle yeni kayıt oluşturma.
-- **Listeleme ve Filtreleme (Read & Filter):** Kayıtları kart yapısında görüntüleme ve **All**, **Book**, **Movie** sekmeleriyle türe göre filtreleme.
-- **Güncelleme (Update):** Mevcut bir kaydın bilgilerini, durumunu veya puanını düzenleme.
-- **Silme (Delete):** İstenmeyen kayıtları listeden tek tıkla kaldırma.
-- **Kalıcı Veri Saklama (LocalStorage):** Tarayıcı yenilense dahi tüm verilerin tarayıcı hafızasında korunması.
+## ✨ Features
 
-## 🛠️ Kullanılan Teknolojiler
+- **Create:** Add new books or movies with title, type (Book / Movie), creator (Author / Director), status, and a 1–5 star rating.
+- **Read & Filter:** View all entries in a responsive card layout and filter items by category using **All**, **Book**, and **Movie** tabs.
+- **Update:** Edit existing items to update their details, reading/watching status, or rating.
+- **Delete:** Remove unwanted entries from the list with a single click.
+- **Persistent Storage (LocalStorage):** Automatically saves all records in the browser so data persists across page reloads.
+
+## 🛠️ Tech Stack
 
 - **React** (Vite)
 - **Tailwind CSS**
 - **JavaScript (ES6+)**
 - **LocalStorage API**
 
-## 📁 Proje Klasör Yapısı
+## 📁 Project Structure
 
 ```text
 watch-readlist/
